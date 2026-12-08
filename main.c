@@ -19,12 +19,6 @@
 #define SCL_PIN_2      14
 #define ADDR_2         0x3C
 
-/* ─────────── EDIT THESE TWO LINES ───────────
- * STREAM_URL must be the LAN IP of the PC running the Python server,
- * NOT localhost. On the PC, find it with:  ip -4 addr | grep 192.168
- * On the ESP32, verify with the boot log line "IP: 192.168.x.y".
- * Both must be on the same subnet.
- */
 #define STREAM_HOST    "192.168.31.37"     /* <-- change me */
 #define STREAM_URL     "http://" STREAM_HOST ":8000/raw"
 
