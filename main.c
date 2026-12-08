@@ -105,9 +105,7 @@ static void wifi_scan_and_print(void)
     ESP_LOGI(TAG, "----------------------");
 }
 
-/* Wait until DHCP has assigned a real (non-zero) IPv4 address.
- * esp_wifi_sta_get_ap_info() only tells you that L2 association succeeded,
- * which can be >1 second before the IP is usable. That was the original bug. */
+/* Wait until DHCP has assigned a real (non-zero) IPv4 address. BEFORE IP IS USABLE. original bug. */
 static bool wait_for_ip(uint32_t timeout_ms)
 {
     esp_netif_t *netif = esp_netif_get_handle_from_ifkey("WIFI_STA_DEF");
